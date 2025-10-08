@@ -1,0 +1,105 @@
+
+:root {
+    --color-2: #D6E7F3;
+    --color-1: #1E93AB;
+    --color-3: #871D1D;
+    --color-4: #B44636;
+    --color-5: #2C0F12;
+    --color-6: #6B1E23;
+    
+    /* --sidbar-width: 240px; */
+    /* --font-base: "Bai Jamjuree"; */
+}
+/*  */
+.navbar{
+    background-color: #1E93AB;
+} 
+ @media (min-width: 992px) {
+    .navbar {
+        min-height: 100vh;
+        width:250px;
+        background-color: var(--color-1);
+        /* background-size: cover; */
+        /* background-position: center; */
+    } 
+    #content-wrapper {
+        margin-left: 250px;
+    }
+}
+.nav-text{
+    color: var(--color-2) ;
+}
+.home-text{
+    color: var(--color-3);
+}
+
+.home-bg{
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+@media (min-width: 992px) {
+    .Dashboardnavbar {
+        min-height: 100vh;
+        width:250px;
+        
+         background-size: cover; 
+         background-position: center; 
+    } 
+    #content-wrapper {
+        margin-left: 250px;
+    }
+}
+
+
+
+        .nav-link {
+          color: white !important;
+          transition: 0.3s ease;
+        }
+        .nav-link:hover {
+          color: #ffeb3b !important;
+          transform: translateY(-2px);
+        }
+        .active-link {
+          color: #ffeb3b !important;
+          border-bottom: 2px solid #ffeb3b;
+        }
+        .dropdown-menu {
+          border-radius: 10px;
+          overflow: hidden;
+        }
+        .dropdown-item:hover {
+          background-color: #2196f3 !important;
+          color: white !important;
+        }
+
+
+.sidebar.active {
+          left: 0 !important;
+        }
+        .sidebar .nav-link {
+          color: #cfd8dc;
+          font-weight: 500;
+          padding: 12px 20px;
+          border-radius: 8px;
+          margin: 4px 0;
+          display: flex;
+          align-items: center;
+        }
+        .sidebar .nav-link:hover {
+          background: #F3F2EC;
+          color: #3E0703 !important;
+        }
+        @media (min-width: 992px) {
+          .sidebar {
+            left: 0 !important;
+          }
+          .overlay {
+            display: none;
+          }
+          .content {
+            margin-left: 250px;
+          }
+        }
